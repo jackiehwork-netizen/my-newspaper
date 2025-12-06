@@ -1,0 +1,5 @@
+baseURL = "https://my-newspaper.netlify.app/"
+languageCode = "en-us"
+title = "JustTruth" # change this to your site name
+theme = "newspaper-inspo"
+paginate = 10
